@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja Online - Eletrônicos Importados</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-content">
+    <button class="cart-btn" id="cartBtn">
+      <svg width="" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <path d="M16 10a4 4 0 01-8 0"/>
+      </svg>
+      Carrinho
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO SECTION -->
+<div class="hero">
+  <div class="glow-orb"></div>
+  <div class="logo"><img src="../loja-html/img/logotipoflavinhoimport.png" alt=""></div>
+  <h1>Os melhores <br><span class="accent">imports</span> do mercado</h1>
+  <p>Celulares, relógios, caixas de som e muito mais. Faça seu pedido e finalize direto pelo WhatsApp.</p>
+</div>
+
+<!-- SEARCH BAR -->
+<div class="search-wrap">
+  <input class="search-input" type="text" placeholder="🔍 Buscar produto..." id="searchInput">
+</div>
+
+<!-- CATEGORY TABS -->
+<div class="cats-wrapper">
+  <div class="cats" id="catTabs"></div>
+</div>
+
+<!-- MAIN CONTENT -->
+<main id="mainContent"></main>
+
+<!-- CART OVERLAY -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- CART DRAWER -->
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-head">
+    <h3>🛒 Seu Carrinho</h3>
+    <button class="close-btn" id="closeCartBtn">×</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-total-row">
+      <span class="cart-total-label">Total</span>
+      <span class="cart-total-value" id="cartTotal">R$ 0,00</span>
+    </div>
+    <button class="wpp-btn" id="wppBtn">
+      <span class="wpp-icon">💬</span> Finalizar pelo WhatsApp
+    </button>
+    <button class="clear-btn" id="clearCartBtn">Limpar carrinho</button>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
